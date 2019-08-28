@@ -6,7 +6,7 @@ For it to work it assumes that your sites are grouped together on a test or deve
 
 ## To install
 
-1. Clone the repository to the plugins directory of one of your sites
+1. Clone the repository into a folder named wp-check-updates within the plugins directory of one of your sites
 2. Edit the wp-check-updates.php file at line 29, to reflect the path to your sites e.g.
 
 `public $path_to_sites = 'C:/wamp64/www/wordpress_sites/';`
